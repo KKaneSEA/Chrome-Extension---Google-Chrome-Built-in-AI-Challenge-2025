@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Terms of Use Legal Name Finder",
+  "version": "1.0",
+  "description": "Uses Chrome's on-device AI to find a site's legal name from its Terms of Service.",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": ["http://*/*", "https://*/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://*/*", "http://*/*"],
+      "js": ["content.js"]
+    }
+  ]
+
+}
+
+
+
+
+
+
+
+  
+
